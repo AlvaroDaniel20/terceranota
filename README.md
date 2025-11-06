@@ -36,3 +36,7 @@ https://star-saver-473.notion.site/Unidad-4-Herencia-255a0cdf497e809b992cd19b911
 ## La Miga
 
 https://star-saver-473.notion.site/La-Miga-2a2a0cdf497e80569b2cca31e294cf98 
+
+## UML La Miga
+
+https://miro.com/welcomeonboard/K0dzeG43d3JCbE4vRFdPc3N0T3lDbnJLNXlaUVFEVUJOODJpQzVsNGhuU3UycHkvZVVLMXJGYk5najJuNW55WldGcTVuZlNVbng1MlR6bWFwbFF4eDc3Z2dUUk1LVDZ1V2JPTVAxOS9laTA5b1V6UWtJYjB1UTRXc1lyYWhCUFNnbHpza3F6REdEcmNpNEFOMmJXWXBBPT0hdjE=?share_link_id=450049136774 
